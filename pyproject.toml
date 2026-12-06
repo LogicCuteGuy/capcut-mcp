@@ -5,7 +5,7 @@ description = "MCP server that controls CapCut PC: live background control of th
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-dependencies = ["mcp>=1.0", "pycapcut>=0.0.4", "pillow"]
+dependencies = ["mcp>=1.20,<2", "pycapcut==0.0.4", "pillow"]
 keywords = ["mcp", "capcut", "video-editing", "claude"]
 classifiers = ["Operating System :: Microsoft :: Windows", "Programming Language :: Python :: 3"]
 
