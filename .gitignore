@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# generated test media and exports
+demo/
+*.mp4
+*.mov
+*.png
+
+# local agent/tool state
+.deep-think/
+.specs/
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

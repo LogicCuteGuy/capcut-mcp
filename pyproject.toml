@@ -1,0 +1,23 @@
+[project]
+name = "capcut-mcp"
+version = "0.1.0"
+description = "MCP server that controls CapCut PC: live background control of the open window, and project editing by file"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0", "pycapcut>=0.0.4", "pillow"]
+keywords = ["mcp", "capcut", "video-editing", "claude"]
+classifiers = ["Operating System :: Microsoft :: Windows", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Repository = "https://github.com/LogicCuteGuy/capcut-mcp"
+
+[project.scripts]
+capcut-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]
