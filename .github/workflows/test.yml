@@ -14,3 +14,5 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
       - run: python docs/gen_tools.py && git diff --exit-code docs/TOOLS.md
+      - uses: astral-sh/setup-uv@v6
+      - run: uv build

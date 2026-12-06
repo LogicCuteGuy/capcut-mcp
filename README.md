@@ -33,29 +33,39 @@ explains how it works and its limits.
 
 ## Install
 
+### With uv (recommended)
+
+[uv](https://docs.astral.sh/uv/) installs and runs it in its own environment, with no clone and no
+`pip install`:
+
+```
+claude mcp add capcut -s user -- uvx --from git+https://github.com/LogicCuteGuy/capcut-mcp capcut-mcp
+```
+
+Claude Desktop: add this to `%APPDATA%\Claude\claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "capcut": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/LogicCuteGuy/capcut-mcp", "capcut-mcp"]
+    }
+  }
+}
+```
+
+To update to the latest version, run `uvx --refresh --from git+https://github.com/LogicCuteGuy/capcut-mcp capcut-mcp`
+once, or add `--refresh` to the args.
+
+### With pip
+
 ```
 git clone https://github.com/LogicCuteGuy/capcut-mcp
 cd capcut-mcp
 pip install -r requirements.txt
 python test_server.py        # self-check in a temp folder; your projects are not touched
-```
-
-### Claude Code
-
-```
 claude mcp add capcut -s user -- python C:\path\to\capcut-mcp\server.py
-```
-
-### Claude Desktop
-
-Add this to `%APPDATA%\Claude\claude_desktop_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "capcut": { "command": "python", "args": ["C:\\path\\to\\capcut-mcp\\server.py"] }
-  }
-}
 ```
 
 ## How to use it
